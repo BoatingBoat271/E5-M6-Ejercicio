@@ -1,0 +1,20 @@
+{
+  "name": "e5-m6-ejercicio",
+  "version": "1.0.0",
+  "description": "CLI Gestor de Tareas por Consola con Node.js y yargs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "node",
+    "cli",
+    "yargs",
+    "commonjs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "yargs": "^18.0.0"
+  }
+}
